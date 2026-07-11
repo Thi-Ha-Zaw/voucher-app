@@ -1,0 +1,25 @@
+{
+    "invoices": [
+        {
+            "id": 1,
+            "name": "Invoice 1",
+            "amount": 1000,
+            "date": "2023-01-01",
+            "status": "pending"
+        },
+        {
+            "id": 2,
+            "name": "Invoice 2",
+            "amount": 2000,
+            "date": "2023-02-01",
+            "status": "paid"
+        },
+        {
+            "id": 3,
+            "name": "Invoice 3",
+            "amount": 3000,
+            "date": "2023-03-01",
+            "status": "pending"
+        }
+    ]
+}
