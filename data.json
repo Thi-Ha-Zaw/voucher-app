@@ -1,25 +1,57 @@
 {
-    "invoices": [
-        {
-            "id": 1,
-            "name": "Invoice 1",
-            "amount": 1000,
-            "date": "2023-01-01",
-            "status": "pending"
-        },
-        {
-            "id": 2,
-            "name": "Invoice 2",
-            "amount": 2000,
-            "date": "2023-02-01",
-            "status": "paid"
-        },
-        {
-            "id": 3,
-            "name": "Invoice 3",
-            "amount": 3000,
-            "date": "2023-03-01",
-            "status": "pending"
-        }
-    ]
+  "invoices": [
+    {
+      "id": 1,
+      "name": "Invoice 1",
+      "amount": 1000,
+      "date": "2023-01-01",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "Invoice 2",
+      "amount": 2000,
+      "date": "2023-02-01",
+      "status": "paid"
+    },
+    {
+      "id": 3,
+      "name": "Invoice 3",
+      "amount": 3000,
+      "date": "2023-03-01",
+      "status": "pending"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_101",
+      "name": "Ergonomic Mechanical Keyboard",
+      "price": 129.99,
+      "created_at": "2026-01-15T08:30:00Z"
+    },
+    {
+      "id": "prod_102",
+      "name": "Wireless Noise-Canceling Headphones",
+      "price": 249.5,
+      "created_at": "2026-02-03T14:15:22Z"
+    },
+    {
+      "id": "prod_103",
+      "name": "Ultra-Wide Gaming Monitor 34\"",
+      "price": 499.0,
+      "created_at": "2026-03-10T11:45:10Z"
+    },
+    {
+      "id": "prod_104",
+      "name": "USB-C Multi-Port Hub",
+      "price": 35.25,
+      "created_at": "2026-04-01T09:05:43Z"
+    },
+    {
+      "id": "prod_105",
+      "name": "Adjustable Standing Desk Converter",
+      "price": 185.75,
+      "created_at": "2026-05-18T16:20:00Z"
+    }
+  ]
 }
