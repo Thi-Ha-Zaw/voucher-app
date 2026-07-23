@@ -1,21 +1,21 @@
 {
   "invoices": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Invoice 1",
       "amount": 1000,
       "date": "2023-01-01",
       "status": "pending"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Invoice 2",
       "amount": 2000,
       "date": "2023-02-01",
       "status": "paid"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Invoice 3",
       "amount": 3000,
       "date": "2023-03-01",
@@ -23,24 +23,6 @@
     }
   ],
   "products": [
-    {
-      "id": "prod_101",
-      "name": "Ergonomic Mechanical Keyboard",
-      "price": 129.99,
-      "created_at": "2026-01-15T08:30:00Z"
-    },
-    {
-      "id": "prod_102",
-      "name": "Wireless Noise-Canceling Headphones",
-      "price": 249.5,
-      "created_at": "2026-02-03T14:15:22Z"
-    },
-    {
-      "id": "prod_103",
-      "name": "Ultra-Wide Gaming Monitor 34\"",
-      "price": 499.0,
-      "created_at": "2026-03-10T11:45:10Z"
-    },
     {
       "id": "prod_104",
       "name": "USB-C Multi-Port Hub",
@@ -52,6 +34,31 @@
       "name": "Adjustable Standing Desk Converter",
       "price": 185.75,
       "created_at": "2026-05-18T16:20:00Z"
+    },
+    {
+      "id": "prod_106",
+      "name": "Precision Ergonomic Vertical Mouse",
+      "price": 68.5,
+      "created_at": "2026-06-02T10:12:30Z"
+    },
+    {
+      "id": "prod_108",
+      "name": "Smart LED Desk Lamp with Wireless Charger",
+      "price": 45,
+      "created_at": "2026-06-28T07:55:00Z"
+    },
+    {
+      "id": "prod_109",
+      "name": "Memory Foam Seat Cushion for Office Chair",
+      "price": 32.9,
+      "created_at": "2026-07-09T13:22:11Z"
+    },
+    {
+      "id": "prod_110",
+      "name": "Aluminum Monitor Riser Stand",
+      "price": 42,
+      "created_at": "2026-07-21T11:00:00Z"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
