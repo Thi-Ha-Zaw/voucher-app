@@ -6,6 +6,7 @@ import DashboardPage from "../pages/DashboardPage";
 import Layout from "../layout/Layout";
 import ErrorPage from "../pages/ErrorPage";
 import VoucherPage from "../pages/VoucherPage";
+import ProductCreatePage from "../pages/ProductCreatePage";
 
 
 export const router = createBrowserRouter([
@@ -29,6 +30,10 @@ export const router = createBrowserRouter([
       {
         path: "product",
         element: <ProductPage />,
+      },
+      {
+        path: "product/create",
+        element: <ProductCreatePage />,
       },
       {
         path: "voucher",

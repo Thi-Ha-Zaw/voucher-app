@@ -3,6 +3,7 @@ import useSWR from "swr";
 import ProductTableRowLoader from "./products/ProductTableRowLoader";
 import ProductTableRow from "./products/ProductTableRow";
 import ProductEmptyTableRow from "./products/ProductEmptyTableRow";
+import { Link } from "react-router";
 
 const ProductTable = () => {
   const fetcher = (url) => fetch(url).then((res) => res.json());
@@ -89,9 +90,9 @@ const ProductTable = () => {
                 />
               </svg>
             </button>
-            <button className=" bg-indigo-500 text-gray-50 px-4 py-1.75 rounded-md">
+            <Link to={"/product/create"} className=" bg-indigo-500 text-gray-50 px-4 py-1.75 rounded-md">
               Add new product +
-            </button>
+            </Link>
           </div>
           {/* Dropdown menu */}
           <div
